@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "265686077232",
+    "project_id": "task-management-web-3cc5d",
+    "storage_bucket": "task-management-web-3cc5d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:265686077232:android:0b3447b4a29d9fd26682f5",
+        "android_client_info": {
+          "package_name": "com.example.task_management_web"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAUwe_E11_V55PYT-xxfyPl381K6DTCRcg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
